@@ -1,0 +1,177 @@
+
+
+
+{
+    "categorias": [
+        {
+            "nome": "Elétrica ⚡",
+            "servicos": [
+                {"nome": "Troca de tomada ou interruptor", "preco": "R$ 60,00"},
+                {"nome": "Instalação de luminária simples", "preco": "R$ 80,00"},
+                {"nome": "Instalação de ventilador de teto", "preco": "R$ 180,00"},
+                {"nome": "Troca de disjuntor", "preco": "R$ 90,00"},
+                {"nome": "Passagem de fiação nova (por ponto)", "preco": "R$ 150,00"},
+                {"nome": "Instalação de chuveiro elétrico", "preco": "R$ 120,00"},
+                {"nome": "Instalação de lustre pendente", "preco": "R$ 150,00"},
+                {"nome": "Teste e correção de curto circuito", "preco": "R$ 200,00"}
+            ]
+        },
+        {
+            "nome": "Hidráulica 🚰",
+            "servicos": [
+                {"nome": "Troca de torneira simples", "preco": "R$ 80,00"},
+                {"nome": "Instalação de misturador", "preco": "R$ 150,00"},
+                {"nome": "Troca de sifão", "preco": "R$ 70,00"},
+                {"nome": "Desentupimento simples (pia ou tanque)", "preco": "R$ 120,00"},
+                {"nome": "Instalação de válvula de descarga", "preco": "R$ 180,00"},
+                {"nome": "Troca de registro", "preco": "R$ 90,00"},
+                {"nome": "Instalação de máquina de lavar", "preco": "R$ 160,00"},
+                {"nome": "Correção de pequenos vazamentos", "preco": "R$ 100,00"}
+            ]
+        },
+        {
+            "nome": "Montagem & Instalações 🔧",
+            "servicos": [
+                {"nome": "Montagem de armário pequeno", "preco": "R$ 150,00"},
+                {"nome": "Montagem de guarda-roupa grande", "preco": "R$ 300,00"},
+                {"nome": "Montagem de estante/prateleira", "preco": "R$ 120,00"},
+                {"nome": "Instalação de suporte de TV", "preco": "R$ 120,00"},
+                {"nome": "Instalação de persianas", "preco": "R$ 150,00"},
+                {"nome": "Instalação de varão de cortina", "preco": "R$ 100,00"},
+                {"nome": "Instalação de prateleiras decorativas", "preco": "R$ 80,00"},
+                {"nome": "Instalação de acessórios de banheiro", "preco": "R$ 80,00"}
+            ]
+        },
+        {
+            "nome": "Pequenos Reparos & Manutenção 🛠️",
+            "servicos": [
+                {"nome": "Ajuste de porta emperrada", "preco": "R$ 80,00"},
+                {"nome": "Troca de dobradiça", "preco": "R$ 70,00"},
+                {"nome": "Troca de fechadura", "preco": "R$ 100,00"},
+                {"nome": "Instalação de olho mágico", "preco": "R$ 70,00"},
+                {"nome": "Conserto de gaveta", "preco": "R$ 60,00"},
+                {"nome": "Troca de rodízios de porta de correr", "preco": "R$ 100,00"},
+                {"nome": "Reparo em móveis soltos", "preco": "R$ 80,00"},
+                {"nome": "Fixação de objetos decorativos", "preco": "R$ 60,00"}
+            ]
+        },
+        {
+            "nome": "Pintura, Textura & Acabamento 🎨",
+            "servicos": [
+                {"nome": "Pintura de parede (m²)", "preco": "R$ 25,00"},
+                {"nome": "Pintura de teto (m²)", "preco": "R$ 28,00"},
+                {"nome": "Pintura de porta (cada)", "preco": "R$ 150,00"},
+                {"nome": "Pintura de grades (m²)", "preco": "R$ 40,00"},
+                {"nome": "Aplicação de massa corrida (m²)", "preco": "R$ 20,00"},
+                {"nome": "Pintura de fachada simples (m²)", "preco": "R$ 35,00"},
+                {"nome": "Aplicação de textura acrílica (m²)", "preco": "R$ 45,00"},
+                {"nome": "Retoques gerais em pintura", "preco": "R$ 120,00"}
+            ]
+        },
+        {
+            "nome": "Alvenaria Leve & Reboco 🧱",
+            "servicos": [
+                {"nome": "Pequenos reparos em alvenaria", "preco": "R$ 150,00"},
+                {"nome": "Levantamento de parede pequena (m²)", "preco": "R$ 200,00"},
+                {"nome": "Fechamento de vãos simples", "preco": "R$ 180,00"},
+                {"nome": "Reboco de argamassa (m²)", "preco": "R$ 70,00"},
+                {"nome": "Correção de trincas em paredes", "preco": "R$ 100,00"},
+                {"nome": "Instalação de tijolos de vidro (unidade)", "preco": "R$ 50,00"},
+                {"nome": "Abertura para passagem de tubulação", "preco": "R$ 120,00"},
+                {"nome": "Regularização de parede com massa", "preco": "R$ 60,00"}
+            ]
+        },
+        {
+            "nome": "Revestimentos & Pisos 🪟",
+            "servicos": [
+                {"nome": "Assentamento de porcelanato (m²)", "preco": "R$ 85,00"},
+                {"nome": "Assentamento de cerâmica (m²)", "preco": "R$ 75,00"},
+                {"nome": "Colocação de piso laminado (m²)", "preco": "R$ 45,00"},
+                {"nome": "Colocação de piso vinílico (m²)", "preco": "R$ 55,00"},
+                {"nome": "Instalação de rodapé (metro)", "preco": "R$ 18,00"},
+                {"nome": "Rejuntamento de piso (m²)", "preco": "R$ 25,00"},
+                {"nome": "Substituição de peça trincada", "preco": "R$ 50,00"},
+                {"nome": "Nivelamento de contrapiso (m²)", "preco": "R$ 35,00"}
+            ]
+        },
+        {
+            "nome": "Gesso & Drywall 🌀",
+            "servicos": [
+                {"nome": "Forro acartonado (m²)", "preco": "R$ 140,00"},
+                {"nome": "Sanca (metro linear)", "preco": "R$ 160,00"},
+                {"nome": "Parede em drywall (m²)", "preco": "R$ 120,00"},
+                {"nome": "Divisória de ambiente (m²)", "preco": "R$ 130,00"},
+                {"nome": "Nichos decorativos em gesso (unidade)", "preco": "R$ 180,00"},
+                {"nome": "Detalhes em gesso 3D (m²)", "preco": "R$ 150,00"},
+                {"nome": "Reparos em gesso (buracos, trincas)", "preco": "R$ 100,00"},
+                {"nome": "Reboco em gesso (m²)", "preco": "R$ 80,00"}
+            ]
+        },
+        {
+            "nome": "Impermeabilização 💧",
+            "servicos": [
+                {"nome": "Aplicação de manta líquida (m²)", "preco": "R$ 35,00"},
+                {"nome": "Aplicação de manta asfáltica (m²)", "preco": "R$ 60,00"},
+                {"nome": "Impermeabilização de laje (m²)", "preco": "R$ 50,00"},
+                {"nome": "Tratamento de caixa d’água (m²)", "preco": "R$ 40,00"},
+                {"nome": "Vedação de rodapé contra umidade (metro)", "preco": "R$ 18,00"},
+                {"nome": "Tratamento de infiltração em parede (m²)", "preco": "R$ 45,00"},
+                {"nome": "Proteção de área molhada (banheiro/cozinha)", "preco": "R$ 55,00"},
+                {"nome": "Impermeabilização de fachada (m²)", "preco": "R$ 45,00"}
+            ]
+        },
+        {
+            "nome": "Fachadas Residenciais 🏡",
+            "servicos": [
+                {"nome": "Pintura de fachada (m²)", "preco": "R$ 35,00"},
+                {"nome": "Aplicação de textura grafiato (m²)", "preco": "R$ 45,00"},
+                {"nome": "Limpeza de fachada (m²)", "preco": "R$ 20,00"},
+                {"nome": "Rejuntamento de revestimentos externos", "preco": "R$ 30,00"},
+                {"nome": "Impermeabilização de fachada (m²)", "preco": "R$ 45,00"},
+                {"nome": "Reparos em fissuras externas", "preco": "R$ 80,00"},
+                {"nome": "Substituição de peças soltas (revestimento externo)", "preco": "R$ 50,00"},
+                {"nome": "Nivelamento e acabamento de paredes externas (m²)", "preco": "R$ 60,00"}
+            ]
+        },
+        {
+            "nome": "Madeiramento & Telhados 🪵",
+            "servicos": [
+                {"nome": "Troca de telha solta (cada)", "preco": "R$ 180,00"},
+                {"nome": "Instalação de cumeeira (metro)", "preco": "R$ 80,00"},
+                {"nome": "Substituição de ripas", "preco": "R$ 120,00"},
+                {"nome": "Troca de caibros", "preco": "R$ 180,00"},
+                {"nome": "Revisão geral do telhado", "preco": "R$ 250,00"},
+                {"nome": "Instalação de forro de madeira (m²)", "preco": "R$ 140,00"},
+                {"nome": "Reparos em beiral", "preco": "R$ 100,00"},
+                {"nome": "Calafetação contra goteiras", "preco": "R$ 120,00"}
+            ]
+        },
+        {
+            "nome": "Consultoria & Avaliação 📐",
+            "servicos": [
+                {"nome": "Avaliação de obra", "preco": "R$ 200,00"},
+                {"nome": "Consultoria em acabamentos", "preco": "R$ 250,00"},
+                {"nome": "Laudo de manutenção preventiva", "preco": "R$ 300,00"},
+                {"nome": "Análise de infiltrações", "preco": "R$ 180,00"},
+                {"nome": "Avaliação de estrutura de telhado", "preco": "R$ 220,00"},
+                {"nome": "Consultoria para reformas", "preco": "R$ 250,00"},
+                {"nome": "Orçamento detalhado de obra", "preco": "R$ 200,00"},
+                {"nome": "Indicação de materiais adequados", "preco": "R$ 150,00"}
+            ]
+        },
+        {
+            "nome": "Manutenção Preventiva 🔄",
+            "servicos": [
+                {"nome": "Revisão elétrica", "preco": "R$ 180,00"},
+                {"nome": "Revisão hidráulica", "preco": "R$ 160,00"},
+                {"nome": "Revisão do telhado", "preco": "R$ 200,00"},
+                {"nome": "Revisão de pintura (retoques)", "preco": "R$ 150,00"},
+                {"nome": "Revisão de portas e janelas", "preco": "R$ 120,00"},
+                {"nome": "Inspeção de infiltrações", "preco": "R$ 160,00"},
+                {"nome": "Troca preventiva de registros", "preco": "R$ 90,00"},
+                {"nome": "Checklist anual completo", "preco": "R$ 350,00"}
+            ]
+        }
+    ]
+}
+
